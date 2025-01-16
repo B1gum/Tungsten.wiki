@@ -24,6 +24,8 @@ Currently the plugin supports evaluation of the following mathematical construct
   - Limits
   - Summations
 
+For all of the above, the result can be outputted either analytically or numerically depending on whether the user runs `:TungstenAutoEval`(analytical solution) or `:TungstenAutoEvalNumeric` (numerical solution).
+
 
 ### Simple Arithmetic Expressions
 You can evaluate expressions containing any of the following LaTeX commands:
